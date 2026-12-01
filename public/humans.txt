@@ -1,0 +1,11 @@
+/* TEAM */
+Company: Formation Space Ltd
+Tagline: Build • Grow • Transform
+Site: https://www.formationspace.com.uk
+Contact: formationspaceltd@gmail.com
+Phone / WhatsApp: 03170062959
+
+/* SITE */
+Last update: 2026
+Standards: HTML5, CSS3, TypeScript, React 18, Vite 5, Tailwind CSS
+Components: shadcn/ui, lucide-react, framer-motion
