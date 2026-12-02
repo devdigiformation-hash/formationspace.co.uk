@@ -135,21 +135,21 @@ const ResetPassword = () => {
 
   return (
     <div className="min-h-screen bg-gradient-hero grid-pattern flex flex-col">
-      <div className="container mx-auto px-4 pt-4 pb-2">
-        <Link to="/auth" className="inline-flex items-center gap-2 text-sm hover:opacity-80 transition">
-          <ArrowLeft className="w-4 h-4" /> Back to sign in
-        </Link>
+      <div className="w-full ivory-surface bg-[#F7F1E7] border-b border-[#E2D4C3] text-[#2A170B] mb-6">
+        <div className="container mx-auto px-4 py-3 flex items-center justify-between gap-4">
+          <Link to="/auth" className="inline-flex items-center gap-2 text-sm font-medium text-[#2A170B] hover:text-[#8C4517] transition">
+            <ArrowLeft className="w-4 h-4" /> Back to sign in
+          </Link>
+          <img src={logo} alt="Formation Space Ltd logo — UK LTD & US LLC formation for non-residents worldwide" className="h-12 sm:h-14 w-auto object-contain" />
+          <div className="hidden sm:inline-flex items-center gap-2 text-xs px-3 py-1 rounded-full bg-[#8C4517]/10 text-[#8C4517] font-medium">
+            <ShieldCheck className="w-3.5 h-3.5" />
+            <span>256-bit encrypted</span>
+          </div>
+        </div>
       </div>
 
       <div className="flex-1 flex items-start sm:items-center justify-center px-4 pb-10">
         <div className="w-full max-w-md">
-          <div className="flex flex-col items-center mb-4">
-            <img src={logo} alt="Formation Space Ltd logo — UK LTD & US LLC formation for non-residents worldwide" className="h-20 sm:h-24 w-auto object-contain mb-2" />
-            <div className="inline-flex items-center gap-2 text-xs px-3 py-1 rounded-full glass">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              <span>Secure password reset · 256-bit encrypted</span>
-            </div>
-          </div>
 
           <div className="glass glass-tint-sky rounded-2xl p-5 sm:p-7 shadow-elegant">
             {/* Header */}

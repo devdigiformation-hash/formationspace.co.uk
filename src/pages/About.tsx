@@ -93,36 +93,34 @@ export const About = () => {
           </div>
 
           {/* Logo Showcase & Mission */}
-          <div className="grid lg:grid-cols-2 gap-12 items-center mb-20 p-8 sm:p-12 rounded-3xl glass border border-primary/20">
+          <div className="ivory-surface grid lg:grid-cols-2 gap-12 items-center mb-20 p-8 sm:p-12 rounded-3xl bg-[#F6EFE6] text-[#2A170B] border border-[#DECBB6] shadow-xl">
             <div className="flex justify-center">
-              <div className="bg-white p-6 rounded-2xl shadow-xl border border-white/20 max-w-md w-full">
-                <img
-                  src={logo}
-                  alt="Formation Space Ltd — Build • Grow • Transform"
-                  className="w-full h-auto object-contain"
-                />
-              </div>
+              <img
+                src={logo}
+                alt="Formation Space Ltd — Build • Grow • Transform"
+                className="max-w-md w-full h-auto object-contain"
+              />
             </div>
             <div>
-              <h2 className="text-2xl sm:text-3xl font-bold mb-4">
-                Our Mission: <span className="text-gradient">Build • Grow • Transform</span>
+              <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-[#2A170B]">
+                Our Mission: <span className="text-[#8C4517]">Build • Grow • Transform</span>
               </h2>
-              <p className="text-foreground/90 leading-relaxed mb-4">
+              <p className="text-[#3B2618] leading-relaxed mb-4">
                 Formation Space Ltd was created to eliminate the friction, complexity, and bureaucratic obstacles that international founders face when incorporating businesses in the UK and USA.
               </p>
-              <p className="text-foreground/80 leading-relaxed mb-6">
+              <p className="text-[#5E4A3A] leading-relaxed mb-6">
                 From securing Companies House approval and HMRC UTR numbers to assisting with Wise and PayPal business accounts, our focus is delivering reliable, transparent, and responsive service every step of the way.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
                   href="tel:03170062959"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#8C4517] hover:underline"
                 >
                   <Phone className="w-4 h-4" /> Phone / WhatsApp: 03170062959
                 </a>
                 <a
                   href="mailto:formationspaceltd@gmail.com"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#8C4517] hover:underline"
                 >
                   <Mail className="w-4 h-4" /> formationspaceltd@gmail.com
                 </a>

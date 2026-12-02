@@ -45,7 +45,7 @@ const DigiFooter = () => {
   };
 
   return (
-    <footer className="border-t border-border bg-secondary/30 text-white">
+    <footer className="border-t border-border bg-[#1B120C] text-[#FAF5EF]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
@@ -84,25 +84,26 @@ const DigiFooter = () => {
       </div>
       )}
 
-      {/* Main grid */}
+      {/* Main grid + bottom bar on warm ivory surface so transparent brown logo blends cleanly */}
+      <div className="ivory-surface bg-[#F5EDE2] text-[#2A170B] border-t border-[#DFD1BF]">
       <div className="container mx-auto px-4 py-10 sm:py-14 grid gap-8 sm:gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 items-stretch">
         {/* Brand */}
         <div className="flex flex-col items-center text-center sm:items-start sm:text-left sm:col-span-2 lg:col-span-1 h-full">
-          <div className="bg-white/95 rounded-xl px-3 py-2 shadow-md inline-block mb-4 border border-white/20">
+          <Link to="/" className="inline-block mb-4" aria-label="Formation Space Ltd home">
             <img
               src={logo}
               alt="Formation Space Ltd — Build • Grow • Transform"
-              width="180"
-              height="60"
-              className="h-16 w-auto object-contain"
+              width="200"
+              height="70"
+              className="h-16 sm:h-20 w-auto object-contain"
             />
-          </div>
-          <div className="text-xs text-muted-foreground mb-4">
-            <span className="font-semibold text-foreground text-sm">Formation Space Ltd</span><br />
-            <span className="text-primary font-medium">Build • Grow • Transform</span><br />
+          </Link>
+          <div className="text-xs text-[#5E4A3A] mb-4">
+            <span className="font-semibold text-[#2A170B] text-sm">Formation Space Ltd</span><br />
+            <span className="text-[#8C4517] font-medium">Build • Grow • Transform</span><br />
             Global Corporate Setup &amp; Business Services
           </div>
-          <div className="text-xs text-muted-foreground/80 space-y-1">
+          <div className="text-xs text-[#5E4A3A] space-y-1">
             <p>Official Website: www.formationspace.com.uk</p>
             <p>Direct Support: 03170062959</p>
           </div>
@@ -110,81 +111,81 @@ const DigiFooter = () => {
 
         {/* Corporate Formation */}
         <div>
-          <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-4 text-primary">
+          <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-4 text-[#8C4517]">
             Company Formation
           </div>
-          <ul className="space-y-2 text-sm text-foreground/80">
-            <li><Link to="/uk-services/uk-ltd-formation" className="hover:text-primary transition">UK LTD Formation</Link></li>
-            <li><Link to="/usa-services/us-llc-formation" className="hover:text-primary transition">USA LLC Formation</Link></li>
-            <li><Link to="/id-verification" className="hover:text-primary transition">Companies House ID Verification</Link></li>
-            <li><Link to="/uk-services/registered-office-address" className="hover:text-primary transition">Registered Office Address</Link></li>
-            <li><Link to="/uk-services/utr-codes" className="hover:text-primary transition">HMRC UTR Number</Link></li>
-            <li><Link to="/uk-services" className="hover:text-primary transition">All UK Services</Link></li>
+          <ul className="space-y-2 text-sm text-[#3B2618]">
+            <li><Link to="/uk-services/uk-ltd-formation" className="hover:text-[#8C4517] transition">UK LTD Formation</Link></li>
+            <li><Link to="/usa-services/us-llc-formation" className="hover:text-[#8C4517] transition">USA LLC Formation</Link></li>
+            <li><Link to="/id-verification" className="hover:text-[#8C4517] transition">Companies House ID Verification</Link></li>
+            <li><Link to="/uk-services/registered-office-address" className="hover:text-[#8C4517] transition">Registered Office Address</Link></li>
+            <li><Link to="/uk-services/utr-codes" className="hover:text-[#8C4517] transition">HMRC UTR Number</Link></li>
+            <li><Link to="/uk-services" className="hover:text-[#8C4517] transition">All UK Services</Link></li>
           </ul>
         </div>
 
         {/* Banking & Compliance */}
         <div>
-          <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-4 text-primary">
+          <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-4 text-[#8C4517]">
             Banking &amp; Tax
           </div>
-          <ul className="space-y-2 text-sm text-foreground/80">
-            <li><Link to="/banks-payment-solutions/wise" className="hover:text-primary transition">Wise Bank Account</Link></li>
-            <li><Link to="/banks-payment-solutions/paypal" className="hover:text-primary transition">PayPal Account Setup</Link></li>
-            <li><Link to="/banks-payment-solutions/stripe" className="hover:text-primary transition">Stripe Payment Gateway</Link></li>
-            <li><Link to="/usa-services/ein-number" className="hover:text-primary transition">IRS EIN Number</Link></li>
-            <li><Link to="/usa-services/annual-tax-filing" className="hover:text-primary transition">IRS U.S. Tax Assistance</Link></li>
-            <li><Link to="/banks-payment-solutions" className="hover:text-primary transition">All Banking Solutions</Link></li>
+          <ul className="space-y-2 text-sm text-[#3B2618]">
+            <li><Link to="/banks-payment-solutions/wise" className="hover:text-[#8C4517] transition">Wise Bank Account</Link></li>
+            <li><Link to="/banks-payment-solutions/paypal" className="hover:text-[#8C4517] transition">PayPal Account Setup</Link></li>
+            <li><Link to="/banks-payment-solutions/stripe" className="hover:text-[#8C4517] transition">Stripe Payment Gateway</Link></li>
+            <li><Link to="/usa-services/ein-number" className="hover:text-[#8C4517] transition">IRS EIN Number</Link></li>
+            <li><Link to="/usa-services/annual-tax-filing" className="hover:text-[#8C4517] transition">IRS U.S. Tax Assistance</Link></li>
+            <li><Link to="/banks-payment-solutions" className="hover:text-[#8C4517] transition">All Banking Solutions</Link></li>
           </ul>
         </div>
 
         {/* Digital & Tech */}
         <div>
-          <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-4 text-primary">
+          <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-4 text-[#8C4517]">
             Digital &amp; Growth
           </div>
-          <ul className="space-y-2 text-sm text-foreground/80">
-            <li><Link to="/web-development" className="hover:text-primary transition">Web Development</Link></li>
-            <li><Link to="/software-development" className="hover:text-primary transition">Software &amp; AI Systems</Link></li>
-            <li><Link to="/packages" className="hover:text-primary transition">Packages &amp; Pricing</Link></li>
-            <li><Link to="/about" className="hover:text-primary transition">About Formation Space</Link></li>
-            <li><Link to="/faq" className="hover:text-primary transition">Frequently Asked Questions</Link></li>
-            <li><Link to="/contact" className="hover:text-primary transition">Contact Us</Link></li>
+          <ul className="space-y-2 text-sm text-[#3B2618]">
+            <li><Link to="/web-development" className="hover:text-[#8C4517] transition">Web Development</Link></li>
+            <li><Link to="/software-development" className="hover:text-[#8C4517] transition">Software &amp; AI Systems</Link></li>
+            <li><Link to="/packages" className="hover:text-[#8C4517] transition">Packages &amp; Pricing</Link></li>
+            <li><Link to="/about" className="hover:text-[#8C4517] transition">About Formation Space</Link></li>
+            <li><Link to="/faq" className="hover:text-[#8C4517] transition">Frequently Asked Questions</Link></li>
+            <li><Link to="/contact" className="hover:text-[#8C4517] transition">Contact Us</Link></li>
           </ul>
         </div>
 
         {/* Contact info */}
         <div>
-          <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-4 text-primary">
+          <div className="text-xs uppercase tracking-[0.18em] font-semibold mb-4 text-[#8C4517]">
             Contact Us
           </div>
-          <ul className="space-y-3 text-sm text-foreground/80">
+          <ul className="space-y-3 text-sm text-[#3B2618]">
             <li className="flex items-start gap-2.5">
-              <Mail className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-              <a href="mailto:formationspaceltd@gmail.com" className="hover:text-primary transition break-all">
+              <Mail className="w-4 h-4 text-[#8C4517] mt-0.5 flex-shrink-0" />
+              <a href="mailto:formationspaceltd@gmail.com" className="hover:text-[#8C4517] transition break-all">
                 formationspaceltd@gmail.com
               </a>
             </li>
             <li className="flex items-start gap-2.5">
-              <Phone className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-              <a href="tel:03170062959" className="hover:text-primary transition">
+              <Phone className="w-4 h-4 text-[#8C4517] mt-0.5 flex-shrink-0" />
+              <a href="tel:03170062959" className="hover:text-[#8C4517] transition">
                 03170062959
               </a>
             </li>
             <li className="flex items-start gap-2.5">
-              <WhatsAppIcon className="w-4 h-4 text-[#25D366] mt-0.5 flex-shrink-0" />
+              <WhatsAppIcon className="w-4 h-4 text-[#16803C] mt-0.5 flex-shrink-0" />
               <a
                 href="https://wa.me/923170062959"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackWhatsAppClick("footer_contact_list")}
-                className="hover:text-primary transition"
+                className="hover:text-[#8C4517] transition"
               >
                 WhatsApp: 03170062959
               </a>
             </li>
             <li className="flex items-start gap-2.5">
-              <Clock className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
+              <Clock className="w-4 h-4 text-[#8C4517] mt-0.5 flex-shrink-0" />
               <span>
                 Mon – Sat: 9:00 AM – 10:00 PM<br />
                 Online Support Available
@@ -196,11 +197,12 @@ const DigiFooter = () => {
       </div>
 
       {/* Bottom bar */}
-      <div className="border-t border-border/60">
-        <div className="container mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs opacity-80">
+      <div className="border-t border-[#DFD1BF]">
+        <div className="container mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-[#5E4A3A]">
           <span>© {year} Formation Space Ltd. All rights reserved.</span>
-          <span>Official Platform: <a href="https://www.formationspace.com.uk" className="hover:text-primary underline">www.formationspace.com.uk</a> · Build • Grow • Transform</span>
+          <span>Official Platform: <a href="https://www.formationspace.com.uk" className="text-[#8C4517] hover:underline font-medium">www.formationspace.com.uk</a> · Build • Grow • Transform</span>
         </div>
+      </div>
       </div>
     </footer>
   );

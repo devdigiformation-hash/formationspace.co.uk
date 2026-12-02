@@ -15,7 +15,6 @@ import {
   Layers
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/formation-space-logo.png";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
 interface TabOption {
@@ -137,7 +136,7 @@ export const FormationHero = () => {
         {/* Two-Column Grid: Narrative Left, Interactive Console Right */}
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           {/* Left Column: Brand Statement & Authority */}
-          <div className="lg:col-span-7 text-center lg:text-left">
+          <div className="lg:col-span-7 min-w-0 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-secondary/80 border border-border/80 text-primary text-xs font-semibold mb-4 tracking-wider uppercase">
               <Sparkles className="w-3.5 h-3.5 text-primary" />
               Formation Space Ltd • Corporate Headquarters
@@ -208,10 +207,10 @@ export const FormationHero = () => {
           </div>
 
           {/* Right Column: Interactive Formation Space Launch Console */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-3xl p-6 sm:p-8 bg-card/90 border border-primary/30 shadow-2xl backdrop-blur-xl">
+          <div className="lg:col-span-5 min-w-0">
+            <div className="relative rounded-3xl p-5 sm:p-8 bg-card/90 border border-primary/30 shadow-2xl backdrop-blur-xl">
               {/* Tab Selector Header */}
-              <div className="flex items-center justify-between gap-1 p-1 bg-secondary/80 rounded-2xl mb-6 overflow-x-auto">
+              <div className="grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-1 p-1 bg-secondary/80 rounded-2xl mb-6">
                 {serviceTabs.map((tab) => (
                   <button
                     key={tab.id}
